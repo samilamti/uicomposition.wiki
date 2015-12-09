@@ -1,7 +1,7 @@
 # What is UI Composition and what can it do for me?
 UI Composition is one approach to ease service autonomy in the sense that **separate teams** can work in parallel 
 to solve business problems, letting their solution integrate in the UI layer (as a compliment to their otherwise
-asynchronous message passing).
+asynchronous message passing). More information about UI composition can be found [in this blog post](http://devxp.blogspot.com/2015/12/using-ui-composition-as-integration.html).
 
 Using UI Composition (and utilizing deployment slots, e.g. https://azure.microsoft.com/en-in/documentation/videos/azure-websites-deployment-slots-for-staging-sites/), a team can guarantee that its service is always available for others to consume. Since the UIs produced are intended to be served for an end-user, they are naturally de-normalized and able to contain a rich amount of information and user interaction. This can be contrasted to a service-to-service API, which is often short and to the point, not seldom projecting a storage view.
 
